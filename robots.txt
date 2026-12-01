@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rvnservice.github.io/rvnservice12.github.io/sitemap.xml
